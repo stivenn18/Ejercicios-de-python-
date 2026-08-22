@@ -1,0 +1,5 @@
+nombre = input("ingrese su nombre:")
+print("primer caracter")
+print(nombre[1])
+print("cantidad de letras del nombre:")
+print(len(nombre))
